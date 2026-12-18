@@ -12,6 +12,8 @@ jQuery with XSS, Testing and Secure Version
 - CVE-2020-7656 - XSS - The load method fails to recognize and remove "<script>" HTML tags that contain a whitespace character, i.e: "</script >"
 
 ## Bug list:
+- [#4333](https://bugs.jquery.com/ticket/4333)
+- [#4642](https://bugs.jquery.com/ticket/4642)
 - [#4969](https://bugs.jquery.com/ticket/4969)
 - [#6708](https://bugs.jquery.com/ticket/6708)
 - [#9251](https://bugs.jquery.com/ticket/9251)
@@ -29,4 +31,5 @@ jQuery with XSS, Testing and Secure Version
 - 3.5.0，3.5.1
 - 3.6.0，3.6.1，3.6.2，3.6.3
 - 3.7.0，3.7.1
+- 4.0.0
 
